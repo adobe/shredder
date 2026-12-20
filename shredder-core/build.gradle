@@ -17,6 +17,6 @@ mainClassName = 'com.adobe.aam.shredder.ec2.Main'
 dependencies {
     compile group: 'com.github.davidmoten', name: 'rxjava2-aws', version: '0.1.14'
     compile 'com.github.rholder:guava-retrying:2.0.0'
-    compile 'com.google.inject.extensions:guice-assistedinject:4.0'
+    compile 'com.google.inject.extensions:guice-assistedinject:4.2.3'
     compile group: 'commons-io', name: 'commons-io', version: '2.6'
 }
