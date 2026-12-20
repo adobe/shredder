@@ -16,5 +16,5 @@ mainClassName = 'com.adobe.aam.shredder.ec2.Main'
 
 dependencies {
     compile project(':shredder-core')
-    compile 'com.google.inject.extensions:guice-assistedinject:4.0'
+    compile 'com.google.inject.extensions:guice-assistedinject:4.2.3'
 }
